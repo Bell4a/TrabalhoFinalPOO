@@ -1,7 +1,8 @@
 # TrabalhoFinalPOO
 Trabalho Final da disciplina "Programação Orientada à Objetos" em Java
 
-Tema = Leitura de arquivo .CSV, com tema livre a escolha da pessoa/dupla 
+Tema = Leitura de arquivo .CSV, com tema livre a escolha da pessoa/dupla
+
 Tema Escolhido: Petshop
 
 Requisitos mínimos que o trabalho deverá que possuir:
