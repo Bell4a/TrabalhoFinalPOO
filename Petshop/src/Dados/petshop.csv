@@ -1,0 +1,501 @@
+﻿tipo;id;nome;cpf;telefone;email;cargo;especie;raca;idade;idCliente;idAnimal;idFuncionario;idServico;valor;data;horario;status
+CLIENTE;1;Pedro Silva;00000000001;47995614226;cliente1@email.com;;;;;;;;;;;;
+CLIENTE;2;Rafael Souza;00000000002;47993341057;cliente2@email.com;;;;;;;;;;;;
+CLIENTE;3;Pedro Lima;00000000003;47992458591;cliente3@email.com;;;;;;;;;;;;
+CLIENTE;4;Sofia Rodrigues;00000000004;47991533224;cliente4@email.com;;;;;;;;;;;;
+CLIENTE;5;Ana Santos;00000000005;47994668136;cliente5@email.com;;;;;;;;;;;;
+CLIENTE;6;Rafael Lima;00000000006;47991445199;cliente6@email.com;;;;;;;;;;;;
+CLIENTE;7;Mateus Souza;00000000007;47998038374;cliente7@email.com;;;;;;;;;;;;
+CLIENTE;8;Rafael Almeida;00000000008;47995667265;cliente8@email.com;;;;;;;;;;;;
+CLIENTE;9;Ana Oliveira;00000000009;47998090293;cliente9@email.com;;;;;;;;;;;;
+CLIENTE;10;Beatriz Pereira;00000000010;47993608513;cliente10@email.com;;;;;;;;;;;;
+CLIENTE;11;Mariana Costa;00000000011;47992714803;cliente11@email.com;;;;;;;;;;;;
+CLIENTE;12;Joao Rodrigues;00000000012;47992622631;cliente12@email.com;;;;;;;;;;;;
+CLIENTE;13;Gabriel Costa;00000000013;47995437923;cliente13@email.com;;;;;;;;;;;;
+CLIENTE;14;Maria Almeida;00000000014;47999996414;cliente14@email.com;;;;;;;;;;;;
+CLIENTE;15;Pedro Rodrigues;00000000015;47992322047;cliente15@email.com;;;;;;;;;;;;
+CLIENTE;16;Mateus Pereira;00000000016;47997067228;cliente16@email.com;;;;;;;;;;;;
+CLIENTE;17;Sofia Souza;00000000017;47992166941;cliente17@email.com;;;;;;;;;;;;
+CLIENTE;18;Maria Souza;00000000018;47995855124;cliente18@email.com;;;;;;;;;;;;
+CLIENTE;19;Joao Souza;00000000019;47992694522;cliente19@email.com;;;;;;;;;;;;
+CLIENTE;20;Larissa Pereira;00000000020;47998606962;cliente20@email.com;;;;;;;;;;;;
+CLIENTE;21;Gabriel Oliveira;00000000021;47997210606;cliente21@email.com;;;;;;;;;;;;
+CLIENTE;22;Gabriel Souza;00000000022;47995479144;cliente22@email.com;;;;;;;;;;;;
+CLIENTE;23;Joao Gomes;00000000023;47993871230;cliente23@email.com;;;;;;;;;;;;
+CLIENTE;24;Mateus Souza;00000000024;47993741438;cliente24@email.com;;;;;;;;;;;;
+CLIENTE;25;Isabela Rodrigues;00000000025;47995528972;cliente25@email.com;;;;;;;;;;;;
+CLIENTE;26;Mateus Souza;00000000026;47996440561;cliente26@email.com;;;;;;;;;;;;
+CLIENTE;27;Maria Souza;00000000027;47991538552;cliente27@email.com;;;;;;;;;;;;
+CLIENTE;28;Beatriz Rodrigues;00000000028;47995491946;cliente28@email.com;;;;;;;;;;;;
+CLIENTE;29;Joao Souza;00000000029;47996279418;cliente29@email.com;;;;;;;;;;;;
+CLIENTE;30;Mariana Almeida;00000000030;47997637601;cliente30@email.com;;;;;;;;;;;;
+CLIENTE;31;Isabela Oliveira;00000000031;47995443951;cliente31@email.com;;;;;;;;;;;;
+CLIENTE;32;Lucas Souza;00000000032;47995408072;cliente32@email.com;;;;;;;;;;;;
+CLIENTE;33;Sofia Rodrigues;00000000033;47997700828;cliente33@email.com;;;;;;;;;;;;
+CLIENTE;34;Gabriel Souza;00000000034;47993320821;cliente34@email.com;;;;;;;;;;;;
+CLIENTE;35;Carolina Almeida;00000000035;47992525206;cliente35@email.com;;;;;;;;;;;;
+CLIENTE;36;Maria Santos;00000000036;47993564251;cliente36@email.com;;;;;;;;;;;;
+CLIENTE;37;Julia Rodrigues;00000000037;47992065818;cliente37@email.com;;;;;;;;;;;;
+CLIENTE;38;Larissa Rodrigues;00000000038;47998852574;cliente38@email.com;;;;;;;;;;;;
+CLIENTE;39;Carolina Pereira;00000000039;47991192619;cliente39@email.com;;;;;;;;;;;;
+CLIENTE;40;Pedro Lima;00000000040;47995476583;cliente40@email.com;;;;;;;;;;;;
+CLIENTE;41;Beatriz Santos;00000000041;47995924115;cliente41@email.com;;;;;;;;;;;;
+CLIENTE;42;Felipe Oliveira;00000000042;47998612220;cliente42@email.com;;;;;;;;;;;;
+CLIENTE;43;Ana Pereira;00000000043;47999398441;cliente43@email.com;;;;;;;;;;;;
+CLIENTE;44;Julia Lima;00000000044;47992785277;cliente44@email.com;;;;;;;;;;;;
+CLIENTE;45;Bruno Lima;00000000045;47994337174;cliente45@email.com;;;;;;;;;;;;
+CLIENTE;46;Lucas Costa;00000000046;47993710343;cliente46@email.com;;;;;;;;;;;;
+CLIENTE;47;Mateus Lima;00000000047;47991009594;cliente47@email.com;;;;;;;;;;;;
+CLIENTE;48;Eduardo Costa;00000000048;47999197443;cliente48@email.com;;;;;;;;;;;;
+CLIENTE;49;Ana Santos;00000000049;47997089806;cliente49@email.com;;;;;;;;;;;;
+CLIENTE;50;Bruno Souza;00000000050;47991971823;cliente50@email.com;;;;;;;;;;;;
+CLIENTE;51;Rafael Gomes;00000000051;47992321324;cliente51@email.com;;;;;;;;;;;;
+CLIENTE;52;Joao Almeida;00000000052;47992161193;cliente52@email.com;;;;;;;;;;;;
+CLIENTE;53;Mateus Oliveira;00000000053;47993154051;cliente53@email.com;;;;;;;;;;;;
+CLIENTE;54;Thiago Lima;00000000054;47993770370;cliente54@email.com;;;;;;;;;;;;
+CLIENTE;55;Camila Lima;00000000055;47998099076;cliente55@email.com;;;;;;;;;;;;
+CLIENTE;56;Mariana Lima;00000000056;47994374754;cliente56@email.com;;;;;;;;;;;;
+CLIENTE;57;Bruno Rodrigues;00000000057;47997264956;cliente57@email.com;;;;;;;;;;;;
+CLIENTE;58;Isabela Lima;00000000058;47998574680;cliente58@email.com;;;;;;;;;;;;
+CLIENTE;59;Pedro Souza;00000000059;47994769795;cliente59@email.com;;;;;;;;;;;;
+CLIENTE;60;Joao Costa;00000000060;47991352896;cliente60@email.com;;;;;;;;;;;;
+CLIENTE;61;Sofia Lima;00000000061;47994860684;cliente61@email.com;;;;;;;;;;;;
+CLIENTE;62;Sofia Souza;00000000062;47991120642;cliente62@email.com;;;;;;;;;;;;
+CLIENTE;63;Joao Silva;00000000063;47994841005;cliente63@email.com;;;;;;;;;;;;
+CLIENTE;64;Joao Silva;00000000064;47996543670;cliente64@email.com;;;;;;;;;;;;
+CLIENTE;65;Joao Lima;00000000065;47994993055;cliente65@email.com;;;;;;;;;;;;
+CLIENTE;66;Camila Almeida;00000000066;47994594297;cliente66@email.com;;;;;;;;;;;;
+CLIENTE;67;Mateus Oliveira;00000000067;47998930103;cliente67@email.com;;;;;;;;;;;;
+CLIENTE;68;Rafael Almeida;00000000068;47997829332;cliente68@email.com;;;;;;;;;;;;
+CLIENTE;69;Mariana Santos;00000000069;47992626229;cliente69@email.com;;;;;;;;;;;;
+CLIENTE;70;Felipe Costa;00000000070;47998106470;cliente70@email.com;;;;;;;;;;;;
+CLIENTE;71;Felipe Almeida;00000000071;47991908841;cliente71@email.com;;;;;;;;;;;;
+CLIENTE;72;Pedro Silva;00000000072;47997754864;cliente72@email.com;;;;;;;;;;;;
+CLIENTE;73;Beatriz Santos;00000000073;47995171761;cliente73@email.com;;;;;;;;;;;;
+CLIENTE;74;Mariana Souza;00000000074;47999997381;cliente74@email.com;;;;;;;;;;;;
+CLIENTE;75;Isabela Oliveira;00000000075;47998077999;cliente75@email.com;;;;;;;;;;;;
+CLIENTE;76;Julia Pereira;00000000076;47998761611;cliente76@email.com;;;;;;;;;;;;
+CLIENTE;77;Rafael Santos;00000000077;47998434500;cliente77@email.com;;;;;;;;;;;;
+CLIENTE;78;Mateus Santos;00000000078;47991848731;cliente78@email.com;;;;;;;;;;;;
+CLIENTE;79;Mateus Silva;00000000079;47992564689;cliente79@email.com;;;;;;;;;;;;
+CLIENTE;80;Rafael Oliveira;00000000080;47997818496;cliente80@email.com;;;;;;;;;;;;
+CLIENTE;81;Thiago Almeida;00000000081;47994586084;cliente81@email.com;;;;;;;;;;;;
+CLIENTE;82;Larissa Silva;00000000082;47993762152;cliente82@email.com;;;;;;;;;;;;
+CLIENTE;83;Larissa Silva;00000000083;47997550190;cliente83@email.com;;;;;;;;;;;;
+CLIENTE;84;Camila Almeida;00000000084;47995785687;cliente84@email.com;;;;;;;;;;;;
+CLIENTE;85;Felipe Lima;00000000085;47999164991;cliente85@email.com;;;;;;;;;;;;
+CLIENTE;86;Lucas Souza;00000000086;47995977931;cliente86@email.com;;;;;;;;;;;;
+CLIENTE;87;Mariana Silva;00000000087;47992022698;cliente87@email.com;;;;;;;;;;;;
+CLIENTE;88;Beatriz Silva;00000000088;47991841248;cliente88@email.com;;;;;;;;;;;;
+CLIENTE;89;Sofia Almeida;00000000089;47999436429;cliente89@email.com;;;;;;;;;;;;
+CLIENTE;90;Carolina Oliveira;00000000090;47991954280;cliente90@email.com;;;;;;;;;;;;
+CLIENTE;91;Carolina Santos;00000000091;47994117625;cliente91@email.com;;;;;;;;;;;;
+CLIENTE;92;Joao Gomes;00000000092;47992140194;cliente92@email.com;;;;;;;;;;;;
+CLIENTE;93;Rafael Rodrigues;00000000093;47993011363;cliente93@email.com;;;;;;;;;;;;
+CLIENTE;94;Sofia Souza;00000000094;47991666754;cliente94@email.com;;;;;;;;;;;;
+CLIENTE;95;Eduardo Santos;00000000095;47998033426;cliente95@email.com;;;;;;;;;;;;
+CLIENTE;96;Sofia Gomes;00000000096;47999770838;cliente96@email.com;;;;;;;;;;;;
+CLIENTE;97;Beatriz Pereira;00000000097;47994426900;cliente97@email.com;;;;;;;;;;;;
+CLIENTE;98;Beatriz Souza;00000000098;47995456272;cliente98@email.com;;;;;;;;;;;;
+CLIENTE;99;Larissa Oliveira;00000000099;47996033115;cliente99@email.com;;;;;;;;;;;;
+CLIENTE;100;Isabela Costa;00000000100;47992217071;cliente100@email.com;;;;;;;;;;;;
+FUNCIONARIO;1;Ana Almeida;00000000101;47982677407;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;2;Mateus Souza;00000000102;47989487336;;Tosador;;;;;;;;;;;
+FUNCIONARIO;3;Lucas Costa;00000000103;47982154126;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;4;Gabriel Pereira;00000000104;47983646552;;Tosador;;;;;;;;;;;
+FUNCIONARIO;5;Mateus Pereira;00000000105;47989874152;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;6;Mateus Pereira;00000000106;47982737893;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;7;Camila Santos;00000000107;47982795765;;Atendente;;;;;;;;;;;
+FUNCIONARIO;8;Mateus Oliveira;00000000108;47985569244;;Tosador;;;;;;;;;;;
+FUNCIONARIO;9;Eduardo Souza;00000000109;47986752576;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;10;Camila Lima;00000000110;47989196204;;Tosador;;;;;;;;;;;
+FUNCIONARIO;11;Maria Santos;00000000111;47988106422;;Tosador;;;;;;;;;;;
+FUNCIONARIO;12;Maria Silva;00000000112;47986596150;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;13;Camila Oliveira;00000000113;47988412769;;Atendente;;;;;;;;;;;
+FUNCIONARIO;14;Felipe Lima;00000000114;47981162230;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;15;Joao Oliveira;00000000115;47981604451;;Tosador;;;;;;;;;;;
+FUNCIONARIO;16;Sofia Lima;00000000116;47983484601;;Tosador;;;;;;;;;;;
+FUNCIONARIO;17;Lucas Silva;00000000117;47986171716;;Tosador;;;;;;;;;;;
+FUNCIONARIO;18;Maria Costa;00000000118;47984524499;;Atendente;;;;;;;;;;;
+FUNCIONARIO;19;Rafael Santos;00000000119;47986933742;;Atendente;;;;;;;;;;;
+FUNCIONARIO;20;Felipe Gomes;00000000120;47983592974;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;21;Julia Oliveira;00000000121;47987917152;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;22;Julia Costa;00000000122;47987907400;;Atendente;;;;;;;;;;;
+FUNCIONARIO;23;Rafael Pereira;00000000123;47983670896;;Atendente;;;;;;;;;;;
+FUNCIONARIO;24;Pedro Rodrigues;00000000124;47981649691;;Tosador;;;;;;;;;;;
+FUNCIONARIO;25;Rafael Souza;00000000125;47988722606;;Tosador;;;;;;;;;;;
+FUNCIONARIO;26;Bruno Souza;00000000126;47984740036;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;27;Mariana Rodrigues;00000000127;47986507321;;Tosador;;;;;;;;;;;
+FUNCIONARIO;28;Joao Pereira;00000000128;47986891254;;Atendente;;;;;;;;;;;
+FUNCIONARIO;29;Carolina Rodrigues;00000000129;47989996207;;Tosador;;;;;;;;;;;
+FUNCIONARIO;30;Ana Santos;00000000130;47985382463;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;31;Sofia Pereira;00000000131;47981641849;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;32;Eduardo Rodrigues;00000000132;47986799667;;Atendente;;;;;;;;;;;
+FUNCIONARIO;33;Beatriz Rodrigues;00000000133;47989580255;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;34;Larissa Gomes;00000000134;47984188992;;Tosador;;;;;;;;;;;
+FUNCIONARIO;35;Maria Rodrigues;00000000135;47981028374;;Atendente;;;;;;;;;;;
+FUNCIONARIO;36;Mateus Souza;00000000136;47987110622;;Tosador;;;;;;;;;;;
+FUNCIONARIO;37;Joao Costa;00000000137;47986266630;;Atendente;;;;;;;;;;;
+FUNCIONARIO;38;Pedro Pereira;00000000138;47989508103;;Tosador;;;;;;;;;;;
+FUNCIONARIO;39;Felipe Costa;00000000139;47987751158;;Atendente;;;;;;;;;;;
+FUNCIONARIO;40;Bruno Lima;00000000140;47983135534;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;41;Felipe Rodrigues;00000000141;47983919694;;Atendente;;;;;;;;;;;
+FUNCIONARIO;42;Sofia Pereira;00000000142;47987812810;;Atendente;;;;;;;;;;;
+FUNCIONARIO;43;Ana Pereira;00000000143;47985813613;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;44;Felipe Gomes;00000000144;47986406444;;Tosador;;;;;;;;;;;
+FUNCIONARIO;45;Isabela Almeida;00000000145;47984585314;;Atendente;;;;;;;;;;;
+FUNCIONARIO;46;Thiago Oliveira;00000000146;47982422633;;Tosador;;;;;;;;;;;
+FUNCIONARIO;47;Carolina Gomes;00000000147;47986623525;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;48;Rafael Pereira;00000000148;47984768844;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;49;Lucas Silva;00000000149;47981775337;;Veterinario;;;;;;;;;;;
+FUNCIONARIO;50;Thiago Gomes;00000000150;47982221854;;Tosador;;;;;;;;;;;
+ANIMAL;1;Toby;;;;;Gato;SRD;7;92;;;;;;;
+ANIMAL;2;Bob;;;;;Gato;Angorá;8;19;;;;;;;
+ANIMAL;3;Cookie;;;;;Cachorro;Bulldog;8;23;;;;;;;
+ANIMAL;4;Lola;;;;;Gato;Persa;8;16;;;;;;;
+ANIMAL;5;Lola;;;;;Cachorro;Bulldog;11;97;;;;;;;
+ANIMAL;6;Lola;;;;;Coelho;Holandês;14;71;;;;;;;
+ANIMAL;7;Mia;;;;;Cachorro;Vira-lata;16;58;;;;;;;
+ANIMAL;8;Cookie;;;;;Cachorro;Vira-lata;9;99;;;;;;;
+ANIMAL;9;Mel;;;;;Gato;Siamês;9;57;;;;;;;
+ANIMAL;10;Pipoca;;;;;Coelho;Lionhead;8;35;;;;;;;
+ANIMAL;11;Nina;;;;;Gato;SRD;3;18;;;;;;;
+ANIMAL;12;Belinha;;;;;Cachorro;Bulldog;5;91;;;;;;;
+ANIMAL;13;Fred;;;;;Cachorro;Bulldog;14;43;;;;;;;
+ANIMAL;14;Simba;;;;;Gato;Angorá;2;27;;;;;;;
+ANIMAL;15;Kiara;;;;;Gato;SRD;1;98;;;;;;;
+ANIMAL;16;Rex;;;;;Gato;Angorá;1;46;;;;;;;
+ANIMAL;17;Bidu;;;;;Gato;Angorá;8;63;;;;;;;
+ANIMAL;18;Toby;;;;;Gato;Angorá;16;4;;;;;;;
+ANIMAL;19;Nina;;;;;Gato;Angorá;6;60;;;;;;;
+ANIMAL;20;Kiara;;;;;Coelho;Holandês;1;51;;;;;;;
+ANIMAL;21;Simba;;;;;Coelho;Holandês;1;11;;;;;;;
+ANIMAL;22;Mia;;;;;Cachorro;Bulldog;6;7;;;;;;;
+ANIMAL;23;Pipoca;;;;;Gato;Maine Coon;7;59;;;;;;;
+ANIMAL;24;Simba;;;;;Gato;Angorá;9;97;;;;;;;
+ANIMAL;25;Fred;;;;;Gato;Persa;16;3;;;;;;;
+ANIMAL;26;Mel;;;;;Cachorro;Golden Retriever;8;84;;;;;;;
+ANIMAL;27;Belinha;;;;;Coelho;Mini Lop;1;32;;;;;;;
+ANIMAL;28;Nina;;;;;Cachorro;Pinscher;5;31;;;;;;;
+ANIMAL;29;Mia;;;;;Gato;Persa;7;60;;;;;;;
+ANIMAL;30;Max;;;;;Gato;Siamês;4;100;;;;;;;
+ANIMAL;31;Kiara;;;;;Gato;Persa;1;40;;;;;;;
+ANIMAL;32;Belinha;;;;;Coelho;Lionhead;13;92;;;;;;;
+ANIMAL;33;Rex;;;;;Cachorro;Pinscher;8;14;;;;;;;
+ANIMAL;34;Luna;;;;;Coelho;Holandês;4;73;;;;;;;
+ANIMAL;35;Amora;;;;;Gato;SRD;14;85;;;;;;;
+ANIMAL;36;Simba;;;;;Cachorro;Pinscher;11;2;;;;;;;
+ANIMAL;37;Lola;;;;;Gato;Persa;14;47;;;;;;;
+ANIMAL;38;Cookie;;;;;Coelho;Mini Lop;14;23;;;;;;;
+ANIMAL;39;Simba;;;;;Coelho;Lionhead;16;60;;;;;;;
+ANIMAL;40;Bidu;;;;;Coelho;Holandês;9;42;;;;;;;
+ANIMAL;41;Lola;;;;;Cachorro;Golden Retriever;15;32;;;;;;;
+ANIMAL;42;Bob;;;;;Coelho;Holandês;13;44;;;;;;;
+ANIMAL;43;Belinha;;;;;Gato;Maine Coon;6;63;;;;;;;
+ANIMAL;44;Billy;;;;;Gato;Maine Coon;11;36;;;;;;;
+ANIMAL;45;Belinha;;;;;Coelho;Lionhead;1;67;;;;;;;
+ANIMAL;46;Fred;;;;;Cachorro;Poodle;14;63;;;;;;;
+ANIMAL;47;Chico;;;;;Cachorro;Vira-lata;16;83;;;;;;;
+ANIMAL;48;Bidu;;;;;Gato;Persa;3;38;;;;;;;
+ANIMAL;49;Kiara;;;;;Gato;Siamês;10;85;;;;;;;
+ANIMAL;50;Fred;;;;;Gato;Angorá;12;55;;;;;;;
+ANIMAL;51;Rex;;;;;Gato;Maine Coon;15;35;;;;;;;
+ANIMAL;52;Belinha;;;;;Gato;Siamês;4;93;;;;;;;
+ANIMAL;53;Belinha;;;;;Gato;Persa;6;25;;;;;;;
+ANIMAL;54;Kiara;;;;;Coelho;Lionhead;9;93;;;;;;;
+ANIMAL;55;Belinha;;;;;Coelho;Holandês;10;13;;;;;;;
+ANIMAL;56;Rex;;;;;Gato;Siamês;12;23;;;;;;;
+ANIMAL;57;Luna;;;;;Cachorro;Vira-lata;5;36;;;;;;;
+ANIMAL;58;Nina;;;;;Cachorro;Pinscher;10;90;;;;;;;
+ANIMAL;59;Kiara;;;;;Coelho;Lionhead;4;2;;;;;;;
+ANIMAL;60;Pipoca;;;;;Gato;Angorá;16;57;;;;;;;
+ANIMAL;61;Thor;;;;;Cachorro;Labrador;9;62;;;;;;;
+ANIMAL;62;Kiara;;;;;Cachorro;Bulldog;16;10;;;;;;;
+ANIMAL;63;Nina;;;;;Coelho;Holandês;2;20;;;;;;;
+ANIMAL;64;Thor;;;;;Coelho;Lionhead;3;32;;;;;;;
+ANIMAL;65;Cookie;;;;;Coelho;Lionhead;8;100;;;;;;;
+ANIMAL;66;Kiara;;;;;Gato;Angorá;15;39;;;;;;;
+ANIMAL;67;Thor;;;;;Gato;Maine Coon;2;79;;;;;;;
+ANIMAL;68;Mel;;;;;Cachorro;Vira-lata;7;34;;;;;;;
+ANIMAL;69;Mel;;;;;Cachorro;Poodle;6;71;;;;;;;
+ANIMAL;70;Billy;;;;;Cachorro;Labrador;14;58;;;;;;;
+ANIMAL;71;Rex;;;;;Gato;Maine Coon;2;30;;;;;;;
+ANIMAL;72;Bidu;;;;;Coelho;Lionhead;15;10;;;;;;;
+ANIMAL;73;Thor;;;;;Gato;SRD;7;55;;;;;;;
+ANIMAL;74;Nina;;;;;Coelho;Mini Lop;5;35;;;;;;;
+ANIMAL;75;Billy;;;;;Cachorro;Labrador;6;40;;;;;;;
+ANIMAL;76;Thor;;;;;Coelho;Holandês;10;57;;;;;;;
+ANIMAL;77;Cookie;;;;;Gato;Maine Coon;13;35;;;;;;;
+ANIMAL;78;Billy;;;;;Coelho;Lionhead;15;11;;;;;;;
+ANIMAL;79;Mia;;;;;Cachorro;Bulldog;11;78;;;;;;;
+ANIMAL;80;Kiara;;;;;Cachorro;Labrador;8;87;;;;;;;
+ANIMAL;81;Luna;;;;;Coelho;Mini Lop;9;74;;;;;;;
+ANIMAL;82;Max;;;;;Cachorro;Bulldog;15;36;;;;;;;
+ANIMAL;83;Chico;;;;;Coelho;Lionhead;16;12;;;;;;;
+ANIMAL;84;Thor;;;;;Gato;Angorá;11;42;;;;;;;
+ANIMAL;85;Chico;;;;;Cachorro;Golden Retriever;14;89;;;;;;;
+ANIMAL;86;Mel;;;;;Gato;Angorá;2;59;;;;;;;
+ANIMAL;87;Toby;;;;;Gato;Maine Coon;11;15;;;;;;;
+ANIMAL;88;Luna;;;;;Coelho;Mini Lop;15;53;;;;;;;
+ANIMAL;89;Chico;;;;;Cachorro;Pinscher;12;80;;;;;;;
+ANIMAL;90;Mia;;;;;Coelho;Lionhead;2;27;;;;;;;
+ANIMAL;91;Chico;;;;;Coelho;Mini Lop;10;57;;;;;;;
+ANIMAL;92;Max;;;;;Cachorro;Labrador;8;91;;;;;;;
+ANIMAL;93;Simba;;;;;Gato;SRD;1;71;;;;;;;
+ANIMAL;94;Thor;;;;;Cachorro;Poodle;4;60;;;;;;;
+ANIMAL;95;Rex;;;;;Coelho;Mini Lop;16;92;;;;;;;
+ANIMAL;96;Chico;;;;;Coelho;Holandês;9;54;;;;;;;
+ANIMAL;97;Nina;;;;;Gato;Siamês;15;71;;;;;;;
+ANIMAL;98;Mia;;;;;Gato;Siamês;5;9;;;;;;;
+ANIMAL;99;Rex;;;;;Gato;Maine Coon;9;1;;;;;;;
+ANIMAL;100;Lola;;;;;Coelho;Lionhead;16;20;;;;;;;
+ANIMAL;101;Fred;;;;;Coelho;Lionhead;12;43;;;;;;;
+ANIMAL;102;Belinha;;;;;Coelho;Lionhead;15;42;;;;;;;
+ANIMAL;103;Simba;;;;;Coelho;Mini Lop;13;30;;;;;;;
+ANIMAL;104;Toby;;;;;Cachorro;Golden Retriever;16;91;;;;;;;
+ANIMAL;105;Nina;;;;;Gato;Siamês;16;5;;;;;;;
+ANIMAL;106;Lola;;;;;Coelho;Holandês;11;13;;;;;;;
+ANIMAL;107;Nina;;;;;Cachorro;Pinscher;15;2;;;;;;;
+ANIMAL;108;Mia;;;;;Gato;Siamês;3;61;;;;;;;
+ANIMAL;109;Mel;;;;;Gato;SRD;13;84;;;;;;;
+ANIMAL;110;Chico;;;;;Gato;SRD;13;41;;;;;;;
+ANIMAL;111;Rex;;;;;Coelho;Mini Lop;3;31;;;;;;;
+ANIMAL;112;Thor;;;;;Cachorro;Vira-lata;3;56;;;;;;;
+ANIMAL;113;Max;;;;;Coelho;Holandês;4;57;;;;;;;
+ANIMAL;114;Pipoca;;;;;Coelho;Lionhead;1;6;;;;;;;
+ANIMAL;115;Simba;;;;;Cachorro;Golden Retriever;12;48;;;;;;;
+ANIMAL;116;Max;;;;;Cachorro;Poodle;14;73;;;;;;;
+ANIMAL;117;Toby;;;;;Cachorro;Poodle;3;79;;;;;;;
+ANIMAL;118;Kiara;;;;;Coelho;Holandês;8;64;;;;;;;
+ANIMAL;119;Mia;;;;;Cachorro;Poodle;15;82;;;;;;;
+ANIMAL;120;Rex;;;;;Gato;Maine Coon;1;60;;;;;;;
+ANIMAL;121;Lola;;;;;Coelho;Holandês;6;10;;;;;;;
+ANIMAL;122;Simba;;;;;Gato;SRD;10;82;;;;;;;
+ANIMAL;123;Belinha;;;;;Coelho;Lionhead;15;39;;;;;;;
+ANIMAL;124;Toby;;;;;Gato;Angorá;4;31;;;;;;;
+ANIMAL;125;Rex;;;;;Coelho;Lionhead;10;90;;;;;;;
+ANIMAL;126;Bob;;;;;Cachorro;Vira-lata;13;36;;;;;;;
+ANIMAL;127;Chico;;;;;Coelho;Holandês;2;78;;;;;;;
+ANIMAL;128;Belinha;;;;;Gato;Siamês;12;29;;;;;;;
+ANIMAL;129;Thor;;;;;Coelho;Lionhead;5;81;;;;;;;
+ANIMAL;130;Lola;;;;;Coelho;Holandês;2;40;;;;;;;
+ANIMAL;131;Nina;;;;;Cachorro;Pinscher;12;94;;;;;;;
+ANIMAL;132;Simba;;;;;Cachorro;Golden Retriever;11;96;;;;;;;
+ANIMAL;133;Amora;;;;;Cachorro;Poodle;5;70;;;;;;;
+ANIMAL;134;Mia;;;;;Coelho;Holandês;9;22;;;;;;;
+ANIMAL;135;Lola;;;;;Gato;Maine Coon;11;15;;;;;;;
+ANIMAL;136;Toby;;;;;Cachorro;Poodle;8;87;;;;;;;
+ANIMAL;137;Bob;;;;;Coelho;Lionhead;3;51;;;;;;;
+ANIMAL;138;Amora;;;;;Gato;SRD;4;59;;;;;;;
+ANIMAL;139;Toby;;;;;Coelho;Holandês;9;75;;;;;;;
+ANIMAL;140;Bidu;;;;;Coelho;Lionhead;4;87;;;;;;;
+ANIMAL;141;Bidu;;;;;Gato;Persa;11;79;;;;;;;
+ANIMAL;142;Rex;;;;;Coelho;Mini Lop;15;90;;;;;;;
+ANIMAL;143;Luna;;;;;Coelho;Lionhead;4;18;;;;;;;
+ANIMAL;144;Thor;;;;;Cachorro;Golden Retriever;16;15;;;;;;;
+ANIMAL;145;Lola;;;;;Cachorro;Pinscher;5;50;;;;;;;
+ANIMAL;146;Nina;;;;;Gato;SRD;14;76;;;;;;;
+ANIMAL;147;Simba;;;;;Gato;Persa;16;79;;;;;;;
+ANIMAL;148;Lola;;;;;Gato;Persa;12;28;;;;;;;
+ANIMAL;149;Amora;;;;;Gato;Siamês;12;13;;;;;;;
+ANIMAL;150;Toby;;;;;Coelho;Holandês;12;8;;;;;;;
+SERVICO;1;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;2;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;3;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;4;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;5;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;6;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;7;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;8;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;9;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;10;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;11;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;12;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;13;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;14;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;15;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;16;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;17;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;18;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;19;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;20;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;21;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;22;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;23;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;24;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;25;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;26;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;27;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;28;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;29;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;30;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;31;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;32;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;33;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;34;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;35;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;36;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;37;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;38;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;39;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;40;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;41;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;42;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;43;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;44;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;45;Corte de unhas;;;;;;;;;;;;20.00;;;
+SERVICO;46;Banho;;;;;;;;;;;;45.00;;;
+SERVICO;47;Tosa;;;;;;;;;;;;60.00;;;
+SERVICO;48;Banho e tosa;;;;;;;;;;;;95.00;;;
+SERVICO;49;Consulta;;;;;;;;;;;;80.00;;;
+SERVICO;50;Corte de unhas;;;;;;;;;;;;20.00;;;
+AGENDAMENTO;1;;;;;;;;;;71;13;8;;2026-08-28;08:00;Cancelado
+AGENDAMENTO;2;;;;;;;;;;55;42;41;;2026-01-20;08:00;Concluido
+AGENDAMENTO;3;;;;;;;;;;63;9;37;;2026-02-07;16:00;Cancelado
+AGENDAMENTO;4;;;;;;;;;;54;38;14;;2026-04-27;10:00;Agendado
+AGENDAMENTO;5;;;;;;;;;;1;18;10;;2026-09-05;10:00;Agendado
+AGENDAMENTO;6;;;;;;;;;;29;43;2;;2026-01-05;10:00;Agendado
+AGENDAMENTO;7;;;;;;;;;;83;2;12;;2026-01-09;09:00;Cancelado
+AGENDAMENTO;8;;;;;;;;;;108;34;8;;2026-02-24;13:00;Concluido
+AGENDAMENTO;9;;;;;;;;;;93;33;38;;2026-08-04;14:00;Agendado
+AGENDAMENTO;10;;;;;;;;;;12;47;43;;2026-05-17;13:00;Cancelado
+AGENDAMENTO;11;;;;;;;;;;8;4;31;;2026-07-28;13:00;Cancelado
+AGENDAMENTO;12;;;;;;;;;;28;32;46;;2026-02-15;08:00;Concluido
+AGENDAMENTO;13;;;;;;;;;;38;5;9;;2026-10-09;15:00;Cancelado
+AGENDAMENTO;14;;;;;;;;;;141;46;21;;2026-10-13;14:00;Concluido
+AGENDAMENTO;15;;;;;;;;;;117;33;39;;2026-02-14;16:00;Cancelado
+AGENDAMENTO;16;;;;;;;;;;30;42;42;;2026-09-25;15:00;Agendado
+AGENDAMENTO;17;;;;;;;;;;111;29;15;;2026-06-14;16:00;Concluido
+AGENDAMENTO;18;;;;;;;;;;103;27;47;;2026-06-04;13:00;Concluido
+AGENDAMENTO;19;;;;;;;;;;66;24;10;;2026-08-22;08:00;Agendado
+AGENDAMENTO;20;;;;;;;;;;22;6;28;;2026-12-04;15:00;Concluido
+AGENDAMENTO;21;;;;;;;;;;34;36;4;;2026-09-19;14:00;Concluido
+AGENDAMENTO;22;;;;;;;;;;32;27;23;;2026-11-28;16:00;Concluido
+AGENDAMENTO;23;;;;;;;;;;14;19;39;;2026-06-10;08:00;Cancelado
+AGENDAMENTO;24;;;;;;;;;;130;14;10;;2026-08-22;09:00;Agendado
+AGENDAMENTO;25;;;;;;;;;;90;36;24;;2026-05-04;14:00;Agendado
+AGENDAMENTO;26;;;;;;;;;;110;36;50;;2026-10-27;14:00;Cancelado
+AGENDAMENTO;27;;;;;;;;;;143;2;39;;2026-12-22;10:00;Agendado
+AGENDAMENTO;28;;;;;;;;;;47;18;45;;2026-05-25;10:00;Concluido
+AGENDAMENTO;29;;;;;;;;;;2;12;10;;2026-11-19;13:00;Agendado
+AGENDAMENTO;30;;;;;;;;;;37;48;41;;2026-02-01;15:00;Cancelado
+AGENDAMENTO;31;;;;;;;;;;56;25;27;;2026-06-15;09:00;Concluido
+AGENDAMENTO;32;;;;;;;;;;80;47;21;;2026-10-25;14:00;Agendado
+AGENDAMENTO;33;;;;;;;;;;14;10;11;;2026-10-25;08:00;Cancelado
+AGENDAMENTO;34;;;;;;;;;;21;18;29;;2026-07-22;13:00;Cancelado
+AGENDAMENTO;35;;;;;;;;;;114;27;18;;2026-09-07;08:00;Concluido
+AGENDAMENTO;36;;;;;;;;;;111;8;19;;2026-11-22;14:00;Concluido
+AGENDAMENTO;37;;;;;;;;;;135;43;20;;2026-04-02;13:00;Cancelado
+AGENDAMENTO;38;;;;;;;;;;15;1;14;;2026-04-10;16:00;Agendado
+AGENDAMENTO;39;;;;;;;;;;66;19;21;;2026-01-04;13:00;Cancelado
+AGENDAMENTO;40;;;;;;;;;;111;12;9;;2026-09-13;15:00;Agendado
+AGENDAMENTO;41;;;;;;;;;;129;36;43;;2026-06-26;08:00;Concluido
+AGENDAMENTO;42;;;;;;;;;;11;28;2;;2026-02-15;16:00;Concluido
+AGENDAMENTO;43;;;;;;;;;;148;28;37;;2026-12-13;15:00;Concluido
+AGENDAMENTO;44;;;;;;;;;;75;8;26;;2026-06-01;09:00;Cancelado
+AGENDAMENTO;45;;;;;;;;;;118;45;24;;2026-07-03;16:00;Agendado
+AGENDAMENTO;46;;;;;;;;;;63;28;38;;2026-09-13;08:00;Concluido
+AGENDAMENTO;47;;;;;;;;;;80;48;22;;2026-06-08;16:00;Agendado
+AGENDAMENTO;48;;;;;;;;;;20;33;41;;2026-09-04;14:00;Agendado
+AGENDAMENTO;49;;;;;;;;;;90;23;47;;2026-11-27;16:00;Agendado
+AGENDAMENTO;50;;;;;;;;;;61;7;10;;2026-04-09;09:00;Cancelado
+AGENDAMENTO;51;;;;;;;;;;40;49;49;;2026-02-21;09:00;Cancelado
+AGENDAMENTO;52;;;;;;;;;;127;30;49;;2026-10-19;13:00;Cancelado
+AGENDAMENTO;53;;;;;;;;;;145;42;41;;2026-06-20;16:00;Cancelado
+AGENDAMENTO;54;;;;;;;;;;81;10;29;;2026-08-03;13:00;Cancelado
+AGENDAMENTO;55;;;;;;;;;;78;18;38;;2026-06-02;14:00;Agendado
+AGENDAMENTO;56;;;;;;;;;;80;30;29;;2026-01-02;10:00;Concluido
+AGENDAMENTO;57;;;;;;;;;;20;42;6;;2026-10-20;14:00;Concluido
+AGENDAMENTO;58;;;;;;;;;;119;38;36;;2026-12-26;08:00;Concluido
+AGENDAMENTO;59;;;;;;;;;;147;42;13;;2026-10-11;13:00;Cancelado
+AGENDAMENTO;60;;;;;;;;;;39;4;29;;2026-06-04;15:00;Agendado
+AGENDAMENTO;61;;;;;;;;;;130;42;12;;2026-04-02;15:00;Concluido
+AGENDAMENTO;62;;;;;;;;;;113;34;34;;2026-03-20;10:00;Concluido
+AGENDAMENTO;63;;;;;;;;;;73;25;27;;2026-06-25;15:00;Cancelado
+AGENDAMENTO;64;;;;;;;;;;14;41;42;;2026-02-11;10:00;Agendado
+AGENDAMENTO;65;;;;;;;;;;143;44;25;;2026-05-10;15:00;Cancelado
+AGENDAMENTO;66;;;;;;;;;;39;22;6;;2026-11-19;09:00;Concluido
+AGENDAMENTO;67;;;;;;;;;;80;42;45;;2026-07-22;09:00;Cancelado
+AGENDAMENTO;68;;;;;;;;;;22;20;36;;2026-11-13;16:00;Concluido
+AGENDAMENTO;69;;;;;;;;;;33;43;45;;2026-12-27;15:00;Cancelado
+AGENDAMENTO;70;;;;;;;;;;24;42;43;;2026-09-14;10:00;Agendado
+AGENDAMENTO;71;;;;;;;;;;93;20;12;;2026-06-07;16:00;Concluido
+AGENDAMENTO;72;;;;;;;;;;50;15;9;;2026-02-05;10:00;Agendado
+AGENDAMENTO;73;;;;;;;;;;130;50;35;;2026-12-27;14:00;Agendado
+AGENDAMENTO;74;;;;;;;;;;87;50;40;;2026-10-05;13:00;Agendado
+AGENDAMENTO;75;;;;;;;;;;42;12;45;;2026-10-25;16:00;Agendado
+AGENDAMENTO;76;;;;;;;;;;113;3;27;;2026-11-12;15:00;Agendado
+AGENDAMENTO;77;;;;;;;;;;114;40;19;;2026-12-25;16:00;Concluido
+AGENDAMENTO;78;;;;;;;;;;60;35;16;;2026-08-10;16:00;Agendado
+AGENDAMENTO;79;;;;;;;;;;95;44;37;;2026-08-15;16:00;Concluido
+AGENDAMENTO;80;;;;;;;;;;98;33;34;;2026-03-14;16:00;Agendado
+AGENDAMENTO;81;;;;;;;;;;36;17;4;;2026-08-21;16:00;Concluido
+AGENDAMENTO;82;;;;;;;;;;142;7;46;;2026-09-28;16:00;Agendado
+AGENDAMENTO;83;;;;;;;;;;73;6;49;;2026-05-06;13:00;Cancelado
+AGENDAMENTO;84;;;;;;;;;;38;28;6;;2026-08-08;10:00;Agendado
+AGENDAMENTO;85;;;;;;;;;;107;4;26;;2026-06-17;09:00;Concluido
+AGENDAMENTO;86;;;;;;;;;;21;24;15;;2026-06-01;08:00;Cancelado
+AGENDAMENTO;87;;;;;;;;;;86;10;9;;2026-05-02;16:00;Concluido
+AGENDAMENTO;88;;;;;;;;;;36;49;46;;2026-08-16;14:00;Agendado
+AGENDAMENTO;89;;;;;;;;;;21;2;17;;2026-03-07;14:00;Cancelado
+AGENDAMENTO;90;;;;;;;;;;136;28;8;;2026-05-25;09:00;Concluido
+AGENDAMENTO;91;;;;;;;;;;32;4;16;;2026-11-14;16:00;Cancelado
+AGENDAMENTO;92;;;;;;;;;;118;5;8;;2026-08-27;14:00;Cancelado
+AGENDAMENTO;93;;;;;;;;;;5;41;33;;2026-04-19;15:00;Agendado
+AGENDAMENTO;94;;;;;;;;;;75;28;1;;2026-06-20;09:00;Cancelado
+AGENDAMENTO;95;;;;;;;;;;107;12;43;;2026-02-22;14:00;Concluido
+AGENDAMENTO;96;;;;;;;;;;18;34;35;;2026-09-17;14:00;Agendado
+AGENDAMENTO;97;;;;;;;;;;100;31;3;;2026-07-21;10:00;Concluido
+AGENDAMENTO;98;;;;;;;;;;5;23;5;;2026-04-12;15:00;Cancelado
+AGENDAMENTO;99;;;;;;;;;;27;50;38;;2026-06-24;09:00;Agendado
+AGENDAMENTO;100;;;;;;;;;;91;35;22;;2026-11-27;09:00;Cancelado
+AGENDAMENTO;101;;;;;;;;;;119;45;31;;2026-03-21;16:00;Agendado
+AGENDAMENTO;102;;;;;;;;;;17;46;50;;2026-01-15;10:00;Agendado
+AGENDAMENTO;103;;;;;;;;;;12;13;3;;2026-05-11;14:00;Concluido
+AGENDAMENTO;104;;;;;;;;;;140;31;17;;2026-11-02;09:00;Concluido
+AGENDAMENTO;105;;;;;;;;;;92;50;4;;2026-11-28;10:00;Concluido
+AGENDAMENTO;106;;;;;;;;;;32;24;28;;2026-12-13;13:00;Concluido
+AGENDAMENTO;107;;;;;;;;;;87;12;32;;2026-08-23;10:00;Cancelado
+AGENDAMENTO;108;;;;;;;;;;69;6;47;;2026-02-14;13:00;Cancelado
+AGENDAMENTO;109;;;;;;;;;;47;35;19;;2026-02-11;08:00;Concluido
+AGENDAMENTO;110;;;;;;;;;;76;20;29;;2026-12-20;13:00;Agendado
+AGENDAMENTO;111;;;;;;;;;;114;23;29;;2026-12-02;16:00;Concluido
+AGENDAMENTO;112;;;;;;;;;;112;18;41;;2026-01-26;08:00;Cancelado
+AGENDAMENTO;113;;;;;;;;;;104;24;33;;2026-12-26;15:00;Agendado
+AGENDAMENTO;114;;;;;;;;;;8;10;39;;2026-08-22;08:00;Agendado
+AGENDAMENTO;115;;;;;;;;;;18;16;50;;2026-06-21;10:00;Concluido
+AGENDAMENTO;116;;;;;;;;;;146;3;39;;2026-11-05;13:00;Concluido
+AGENDAMENTO;117;;;;;;;;;;96;29;49;;2026-10-03;09:00;Cancelado
+AGENDAMENTO;118;;;;;;;;;;94;26;21;;2026-05-21;09:00;Agendado
+AGENDAMENTO;119;;;;;;;;;;7;48;12;;2026-09-16;13:00;Cancelado
+AGENDAMENTO;120;;;;;;;;;;31;17;50;;2026-12-09;13:00;Agendado
+AGENDAMENTO;121;;;;;;;;;;74;45;32;;2026-02-07;09:00;Agendado
+AGENDAMENTO;122;;;;;;;;;;116;12;46;;2026-02-15;16:00;Cancelado
+AGENDAMENTO;123;;;;;;;;;;82;43;23;;2026-02-23;14:00;Cancelado
+AGENDAMENTO;124;;;;;;;;;;75;20;11;;2026-12-23;15:00;Cancelado
+AGENDAMENTO;125;;;;;;;;;;45;24;33;;2026-02-08;09:00;Agendado
+AGENDAMENTO;126;;;;;;;;;;61;32;2;;2026-09-12;14:00;Concluido
+AGENDAMENTO;127;;;;;;;;;;120;36;9;;2026-02-20;08:00;Concluido
+AGENDAMENTO;128;;;;;;;;;;102;46;47;;2026-09-16;13:00;Concluido
+AGENDAMENTO;129;;;;;;;;;;148;5;9;;2026-11-11;08:00;Concluido
+AGENDAMENTO;130;;;;;;;;;;120;44;34;;2026-03-12;16:00;Cancelado
+AGENDAMENTO;131;;;;;;;;;;47;50;9;;2026-09-14;16:00;Agendado
+AGENDAMENTO;132;;;;;;;;;;32;34;10;;2026-03-10;09:00;Concluido
+AGENDAMENTO;133;;;;;;;;;;58;23;34;;2026-02-10;10:00;Agendado
+AGENDAMENTO;134;;;;;;;;;;142;18;9;;2026-05-21;14:00;Cancelado
+AGENDAMENTO;135;;;;;;;;;;24;33;42;;2026-10-06;14:00;Agendado
+AGENDAMENTO;136;;;;;;;;;;44;43;40;;2026-10-24;10:00;Cancelado
+AGENDAMENTO;137;;;;;;;;;;11;2;6;;2026-11-02;16:00;Cancelado
+AGENDAMENTO;138;;;;;;;;;;68;42;14;;2026-10-25;13:00;Cancelado
+AGENDAMENTO;139;;;;;;;;;;8;32;41;;2026-05-18;15:00;Concluido
+AGENDAMENTO;140;;;;;;;;;;124;16;44;;2026-05-13;13:00;Agendado
+AGENDAMENTO;141;;;;;;;;;;16;11;29;;2026-08-14;13:00;Agendado
+AGENDAMENTO;142;;;;;;;;;;88;39;10;;2026-12-11;10:00;Cancelado
+AGENDAMENTO;143;;;;;;;;;;89;26;9;;2026-06-25;14:00;Cancelado
+AGENDAMENTO;144;;;;;;;;;;28;21;16;;2026-02-15;10:00;Concluido
+AGENDAMENTO;145;;;;;;;;;;64;10;7;;2026-05-02;13:00;Cancelado
+AGENDAMENTO;146;;;;;;;;;;108;16;11;;2026-06-27;14:00;Cancelado
+AGENDAMENTO;147;;;;;;;;;;81;13;49;;2026-08-06;14:00;Concluido
+AGENDAMENTO;148;;;;;;;;;;128;20;32;;2026-02-01;13:00;Cancelado
+AGENDAMENTO;149;;;;;;;;;;118;16;14;;2026-06-19;08:00;Agendado
+AGENDAMENTO;150;;;;;;;;;;73;32;39;;2026-11-27;15:00;Concluido
